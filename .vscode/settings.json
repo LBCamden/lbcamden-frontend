@@ -35,12 +35,8 @@
     "activityBarTop.inactiveForeground": "#e7e7e799",
     "commandCenter.foreground": "#e7e7e7",
     "statusBar.debuggingBackground": "#ae094e",
-<<<<<<< HEAD
     "statusBar.debuggingForeground": "#e7e7e7",
     "statusBar.inactiveBackground": "#ae094e"
-=======
-    "statusBar.debuggingForeground": "#e7e7e7"
->>>>>>> 3ff89545 (Rebuild package)
   },
   "peacock.color": "#ae094e"
 }
