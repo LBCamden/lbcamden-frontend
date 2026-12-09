@@ -5,7 +5,7 @@ import * as lbcamden from "../src/lbcamden/all"
 
 document.body.classList.add("govuk-frontend-supported")
 
-// The Digital Standards site decodes the snippets as HTML entities.
+// The story-source message carries HTML-entity-encoded snippets.
 const escapeSource = (source) => source
   .replaceAll('&', '&amp;')
   .replaceAll('<', '&lt;')
